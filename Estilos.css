@@ -1,0 +1,268 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(
+        135deg,
+        #003366,
+        #0055aa,
+        #990000,
+        #cc0000
+    );
+}
+
+/* HEADER */
+
+header{
+    height:400px;
+    background-image:url("https://cdn-8.motorsport.com/images/mgl/0JXwJARY/s1200/start-action.webp");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+
+}
+
+.header-contenido{
+    background:rgba(0,0,0,.65);
+    color:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.header-contenido h1{
+    font-size:55px;
+}
+
+.header-contenido p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+/* NAV */
+
+nav{
+    background:#111;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav li{
+    padding:18px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ff4d4d;
+}
+
+/* CONTENEDOR SECTION + ASIDE */
+
+.contenedor-principal{
+    width:90%;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+}
+
+section{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+#historia{
+    flex:3;
+}
+
+/* SUBTEMAS CENTRADOS */
+
+h2{
+    text-align:center;
+    color:#cc0000;
+    margin-bottom:20px;
+}
+
+h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* HISTORIA */
+
+article img{
+    width:100%;
+    border-radius:10px;
+    margin:15px 0;
+}
+
+article p{
+    line-height:1.8;
+}
+
+/* ASIDE */
+
+aside{
+    flex:1;
+    background:#1b1b1b;
+    color:white;
+    padding:25px;
+    border-radius:15px;
+}
+
+aside ul{
+    margin-left:20px;
+    margin-bottom:20px;
+}
+
+aside li{
+    margin-bottom:10px;
+}
+
+aside a{
+    color:#4da6ff;
+    text-decoration:none;
+}
+
+aside a:hover{
+    text-decoration:underline;
+}
+
+/* SEGUNDA SECCIÓN */
+
+.info-extra{
+    width:90%;
+    margin:30px auto;
+}
+
+.info-extra img{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:20px auto;
+    background:white;
+    padding:10px;
+    border-radius:10px;
+}
+
+.info-extra p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* TABLA */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#cc0000;
+    color:white;
+}
+
+th,
+td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+/* GALERÍA */
+
+#galeria{
+    width:90%;
+    margin:30px auto;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,.3);
+}
+
+.galeria img:hover{
+    transform:scale(1.04);
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:30px;
+}
+
+footer img{
+    width:120px;
+    margin-bottom:15px;
+}
+
+footer h3{
+    text-align:center;
+}
+
+footer p{
+    text-align:center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .contenedor-principal{
+        flex-direction:column;
+    }
+
+    .galeria{
+        grid-template-columns:1fr;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .header-contenido h1{
+        font-size:35px;
+    }
+
+    .header-contenido p{
+        font-size:18px;
+    }
+}
